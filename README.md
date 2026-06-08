@@ -300,6 +300,9 @@
 [Cryptosynth](https://github.com/g0dEngineer/Cryptosynth)
 - A Cryptosynth Aeon is an Ai powered NFT (Non-fungible-token) or Crypto-art that users can actually download and talk to, powered by blender3d and gpt-2 conversational ai module.
 
+[TWZRD Agent Intel](https://intel.twzrd.xyz)
+- Trust scoring for spatial/metaverse AI agents on Solana. Verify agent wallet identity before x402 paid 3D asset APIs or AR content APIs. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+
 
 ## 👨 Avatar Creation 虚拟身份
 
